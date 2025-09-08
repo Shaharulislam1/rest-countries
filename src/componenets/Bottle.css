@@ -1,0 +1,17 @@
+.card{
+    border: 5px solid green;
+    border-radius: 5px;
+    padding: 10px;
+   height: 380px;
+    width: 300px;
+
+}
+.bottleCard{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+.single{
+    display: flex;
+    gap: 15px;
+}

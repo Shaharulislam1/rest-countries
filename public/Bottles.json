@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "name": "Aqua Pure",
+    "brand": "FreshLife",
+    "size_ml": 500,
+    "price": 20,
+    "material": "Plastic",
+    "image": "https://picsum.photos/200/300?random=1"
+  },
+  {
+    "id": 2,
+    "name": "HydroMax",
+    "brand": "SportPro",
+    "size_ml": 1000,
+    "price": 50,
+    "material": "Stainless Steel",
+    "image": "https://picsum.photos/200/300?random=2"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip",
+    "brand": "GreenWorld",
+    "size_ml": 750,
+    "price": 35,
+    "material": "Glass",
+    "image": "https://picsum.photos/200/300?random=3"
+  },
+  {
+    "id": 4,
+    "name": "ChillMate",
+    "brand": "CoolWare",
+    "size_ml": 1200,
+    "price": 65,
+    "material": "Aluminum",
+    "image": "https://picsum.photos/200/300?random=4"
+  },
+  {
+    "id": 5,
+    "name": "CrystalClear",
+    "brand": "PureDrops",
+    "size_ml": 600,
+    "price": 25,
+    "material": "Plastic",
+    "image": "https://picsum.photos/200/300?random=5"
+  },
+  {
+    "id": 6,
+    "name": "ThermoFlow",
+    "brand": "HeatGuard",
+    "size_ml": 800,
+    "price": 55,
+    "material": "Stainless Steel",
+    "image": "https://picsum.photos/200/300?random=6"
+  },
+  {
+    "id": 7,
+    "name": "AquaGo",
+    "brand": "EveryDay",
+    "size_ml": 400,
+    "price": 18,
+    "material": "Plastic",
+    "image": "https://picsum.photos/200/300?random=7"
+  },
+  {
+    "id": 8,
+    "name": "SipSmart",
+    "brand": "UrbanStyle",
+    "size_ml": 950,
+    "price": 42,
+    "material": "Glass",
+    "image": "https://picsum.photos/200/300?random=8"
+  },
+  {
+    "id": 9,
+    "name": "HydrateX",
+    "brand": "FitLife",
+    "size_ml": 1500,
+    "price": 70,
+    "material": "Stainless Steel",
+    "image": "https://picsum.photos/200/300?random=9"
+  },
+  {
+    "id": 10,
+    "name": "MiniDrop",
+    "brand": "TravelEase",
+    "size_ml": 300,
+    "price": 15,
+    "material": "Plastic",
+    "image": "https://picsum.photos/200/300?random=10"
+  }
+]
+
+
+
+
